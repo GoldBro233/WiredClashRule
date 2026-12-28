@@ -1,0 +1,15 @@
+# Outlook / Hotmail / Microsoft 365 邮件服务，建议直连：部分代理出口登录 IMAP 会报 "User is authenticated but not connected"
+# 不含登录域名（login.live.com、login.microsoftonline.com）和 substrate.office.com（Copilot 可能也会用到）
+
+payload:
+  # IMAP / POP / SMTP
+  - DOMAIN,outlook.office365.com
+  - DOMAIN,smtp.office365.com
+  # 网页版、附件
+  - DOMAIN,outlook.office.com
+  - DOMAIN,outlook.live.com
+  - DOMAIN,attachments.office.net
+  - DOMAIN-SUFFIX,outlook.cloud.microsoft
+  # smtp-mail / imap-mail / pop-mail / eas / autodiscover 等
+  - DOMAIN-SUFFIX,outlook.com
+  - DOMAIN-SUFFIX,hotmail.com
